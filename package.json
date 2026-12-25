@@ -1,0 +1,21 @@
+{
+  "name": "sprinto-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read-only MCP server for Sprinto: audit readiness per framework and a vendor risk review, inside the Developer API's 10 requests a minute",
+  "type": "module",
+  "bin": {
+    "sprinto-mcp": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}
